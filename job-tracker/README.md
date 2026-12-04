@@ -113,9 +113,9 @@ Open the local URL provided by Vite in your browser.
 
 ## 🚀 Live Demo
 
-**Frontend:** https://jobnest-web-git-main-mayank-430b.vercel.app/
+**Frontend:** https://jobnest-web.vercel.app/
 
-**Backend:** https://jobnest-backend-93ja.onrender.com/
+**Backend:** https://jobnest-backend-93ja.onrender.com
 
 ## 🔐 Security
 
