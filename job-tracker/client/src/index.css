@@ -1,1 +1,26 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  *, ::before, ::after { border-color: #e2e8f0; }
+}
+
+/* ---------- Dark mode ---------- */
+.dark body { background: #0f172a; color: #e2e8f0; }
+.dark .bg-slate-50 { background-color: #0f172a; }
+.dark .bg-white { background-color: #1e293b; }
+.dark .bg-slate-100 { background-color: #334155; }
+.dark .bg-slate-800 { background-color: #475569; }
+.dark .bg-blue-50 { background-color: #1e3a5f; }
+.dark .bg-amber-50 { background-color: #422f0a; }
+.dark .bg-green-50 { background-color: #0f3a22; }
+.dark .bg-red-50 { background-color: #451a1a; }
+.dark .text-slate-400, .dark .text-slate-500, .dark .text-slate-600 { color: #94a3b8; }
+.dark .text-blue-700 { color: #93c5fd; }
+.dark .text-green-700 { color: #86efac; }
+.dark *, .dark ::before, .dark ::after { border-color: #475569; }
+.dark input, .dark textarea, .dark select { background-color: #0f172a; color: #e2e8f0; }
+.dark .hover\:bg-slate-50:hover, .dark .hover\:bg-slate-100:hover { background-color: #334155; }
+.dark .recharts-text { fill: #cbd5e1; }
+.dark .recharts-cartesian-grid line { stroke: #334155; }
+.dark .recharts-default-tooltip { background-color: #1e293b !important; border-color: #475569 !important; }

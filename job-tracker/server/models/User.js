@@ -6,6 +6,11 @@ const userSchema = new mongoose.Schema(
     email: { type: String, required: true, unique: true, lowercase: true },
     password: { type: String, required: true },
     skills: { type: [String], default: [] },
+
+    verified: { type: Boolean, default: false },
+    otpHash: String,
+    otpExpires: Date,
+    otpTries: { type: Number, default: 0 },
   },
   { timestamps: true }
 );

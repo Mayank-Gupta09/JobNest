@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Login from "./pages/Login.jsx";
 import Search from "./pages/Search.jsx";
 import Board from "./pages/Board.jsx";
@@ -12,6 +12,12 @@ export default function App() {
   });
   const [tab, setTab] = useState("Search");
   const [boardKey, setBoardKey] = useState(0);
+
+    const [dark, setDark] = useState(() => localStorage.getItem("theme") === "dark");
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark", dark);
+    localStorage.setItem("theme", dark ? "dark" : "light");
+  }, [dark]);
 
   const logout = () => {
     localStorage.removeItem("token");
@@ -41,6 +47,9 @@ export default function App() {
           </nav>
           <div className="text-sm text-slate-500 flex items-center gap-3">
             <span>{user.name}</span>
+              <button onClick={() => setDark(!dark)} className="px-2 py-1 rounded-lg border text-xs">
+              {dark ? "☀️ Light" : "🌙 Dark"}
+            </button>
             <button onClick={logout} className="text-red-600 font-medium">Logout</button>
           </div>
         </div>
